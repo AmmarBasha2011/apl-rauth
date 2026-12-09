@@ -1,20 +1,20 @@
 {
-  "name": "rauth",
-  "package": "rauth",
-  "version": "1.0.0",
-  "title": "مكتبة rauth — مكتبة rauth للغة APL للغة APL",
-  "description": "مكتبة rauth للغة APL. كلمات عربية للغة APL تلف حزمة rauth.",
-  "entry": "rauth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rauth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rauth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rauth"
+ "name": "rauth",
+ "package": "rauth",
+ "version": "1.0.0",
+ "title": "مكتبة rauth للغة APL",
+ "description": "مكتبة rauth للغة APL. كلمات عربية للغة APL تلف حزمة rauth.",
+ "entry": "rauth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rauth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rauth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rauth"
 }
