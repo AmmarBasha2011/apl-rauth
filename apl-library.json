@@ -3,7 +3,7 @@
  "package": "rauth",
  "version": "1.0.0",
  "title": "مكتبة rauth للغة APL",
- "description": "مكتبة rauth للغة APL. كلمات عربية للغة APL تلف حزمة rauth.",
+ "description": "مصادقة OAuth بأسماء عربية: الخدمات والجلسات والرموز.",
  "entry": "rauth_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
